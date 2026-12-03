@@ -1,0 +1,15 @@
+{
+  "name": "gas-sales-report",
+  "version": "1.0.0",
+  "private": true,
+  "description": "売上日報を週ごとに集計し、PDF の週報を作ってメールで送る Google Apps Script のデモ",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/",
+    "sample": "node scripts/generate-sample-data.js",
+    "push": "npx @google/clasp push"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
